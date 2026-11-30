@@ -2,47 +2,47 @@
   "version": 2,
   "source": "Yahoo Finance chart endpoint",
   "disclaimer": "Market data may be delayed. This file is for dashboard analysis and is not an execution feed.",
-  "fetchedAt": "2026-11-30T08:08:10.843Z",
+  "fetchedAt": "2026-11-30T21:21:39.455Z",
   "quotes": {
     "ASSA-B": {
       "symbol": "ASSA-B.ST",
-      "price": 398.6,
+      "price": 396.7,
       "previousClose": 395.7,
-      "dayPct": 0.7328784432651059,
+      "dayPct": 0.25271670457416295,
       "currency": "SEK",
       "exchange": "STO",
       "marketState": null,
-      "fetchedAt": "2026-11-30T08:08:10.700Z"
+      "fetchedAt": "2026-11-30T21:21:39.231Z"
     },
     "NIBE B": {
       "symbol": "NIBE-B.ST",
-      "price": 45.86,
+      "price": 45.17,
       "previousClose": 45.71,
-      "dayPct": 0.32815576460292206,
+      "dayPct": -1.1813607525705483,
       "currency": "SEK",
       "exchange": "STO",
       "marketState": null,
-      "fetchedAt": "2026-11-30T08:08:10.771Z"
+      "fetchedAt": "2026-11-30T21:21:39.331Z"
     },
     "BONEX": {
       "symbol": "BONEX.ST",
-      "price": 340,
+      "price": 347.6,
       "previousClose": 340.6,
-      "dayPct": -0.17615971814445297,
+      "dayPct": 2.0551967116852587,
       "currency": "SEK",
       "exchange": "STO",
       "marketState": null,
-      "fetchedAt": "2026-11-30T08:08:10.809Z"
+      "fetchedAt": "2026-11-30T21:21:39.392Z"
     },
     "OMXS30": {
       "symbol": "^OMX",
-      "price": 3328.8357,
+      "price": 3308.1597,
       "previousClose": 3297.6877,
-      "dayPct": 0.9445406246322285,
+      "dayPct": 0.31755584375077195,
       "currency": "SEK",
       "exchange": "STO",
       "marketState": null,
-      "fetchedAt": "2026-11-30T08:08:10.842Z"
+      "fetchedAt": "2026-11-30T21:21:39.455Z"
     }
   }
 }
