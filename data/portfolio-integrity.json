@@ -1,11 +1,13 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-04T17:24:19.009Z",
+  "checkedAt": "2026-12-04T18:23:59.070Z",
   "localDate": "2026-12-04",
-  "localTime": "18:24",
-  "status": "FAIL",
+  "localTime": "19:23",
+  "status": "WARN",
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "Market feed stale/invalid: 150 minutes"
+  ],
   "reconciled": {
     "ledgerTransactions": 7,
     "journalTransactions": 7,
@@ -28,12 +30,12 @@
     "expectedTotalFees": 80,
     "recordedTotalFees": 80,
     "marketFetchedAt": "2026-12-04T15:54:01.323Z",
-    "marketAgeMinutes": 90
+    "marketAgeMinutes": 150
   },
   "tradeWindow": {
     "weekday": "Fri",
-    "localHour": 18,
-    "localMinute": 24,
-    "auditAdded": true
+    "localHour": 19,
+    "localMinute": 23,
+    "auditAdded": false
   }
 }
