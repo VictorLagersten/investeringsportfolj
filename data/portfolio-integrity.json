@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-22T17:16:04.594Z",
-  "localDate": "2026-12-22",
-  "localTime": "18:16",
-  "status": "PASS",
+  "checkedAt": "2026-12-25T15:57:55.023Z",
+  "localDate": "2026-12-25",
+  "localTime": "16:57",
+  "status": "FAIL",
   "errors": [],
   "warnings": [],
   "reconciled": {
@@ -27,13 +27,13 @@
     "recordedCash": 2.12,
     "expectedTotalFees": 80,
     "recordedTotalFees": 80,
-    "marketFetchedAt": "2026-12-22T16:22:44.518Z",
-    "marketAgeMinutes": 53
+    "marketFetchedAt": "2026-12-25T14:31:21.550Z",
+    "marketAgeMinutes": 87
   },
   "tradeWindow": {
-    "weekday": "Tue",
-    "localHour": 18,
-    "localMinute": 16,
-    "auditAdded": false
+    "weekday": "Fri",
+    "localHour": 16,
+    "localMinute": 57,
+    "auditAdded": true
   }
 }
