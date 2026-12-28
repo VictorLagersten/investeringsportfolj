@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-27T09:42:32.609Z",
+  "generatedAt": "2026-12-28T10:42:02.424Z",
   "source": "Yahoo Finance discovery",
-  "count": 743,
+  "count": 747,
   "coverage": "Handelsbanken-ISK practical universe: Nordics + USA + France + Netherlands + Germany; not guaranteed exhaustive",
   "rows": [
     {
@@ -15,7 +15,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "GOOGL",
@@ -27,7 +27,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "GOOG",
@@ -39,7 +39,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "MSFT",
@@ -51,7 +51,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "NVDA",
@@ -63,7 +63,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "AMZN",
@@ -75,7 +75,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "SPCX",
@@ -87,11 +87,11 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "ANT",
-      "name": "Anthropic, PBC",
+      "name": "Anthropic, PBC Class A Common Stock",
       "exchange": "NMS",
       "marketCap": 2099231326208,
       "currentPrice": 157.05,
@@ -99,7 +99,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "AVGO",
@@ -111,7 +111,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "META",
@@ -123,7 +123,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "TSM",
@@ -135,7 +135,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "TSLA",
@@ -147,7 +147,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "WMT",
@@ -159,7 +159,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "SKHY",
@@ -171,7 +171,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "MU",
@@ -183,7 +183,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "AMD",
@@ -195,7 +195,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "CSCO",
@@ -207,7 +207,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "ASML",
@@ -219,7 +219,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "PLTR",
@@ -231,7 +231,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "KO",
@@ -243,7 +243,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "ORCL",
@@ -255,7 +255,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "BAC",
@@ -267,7 +267,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "INTC",
@@ -279,7 +279,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "ANET",
@@ -291,7 +291,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "NFLX",
@@ -303,7 +303,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "TXN",
@@ -315,7 +315,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "MS",
@@ -327,7 +327,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "GS",
@@ -339,7 +339,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "AMAT",
@@ -351,7 +351,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "SHOP",
@@ -363,7 +363,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "DELL",
@@ -375,7 +375,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "LRCX",
@@ -387,7 +387,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "VZ",
@@ -399,7 +399,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "APH",
@@ -411,7 +411,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "KLAC",
@@ -423,7 +423,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "ADI",
@@ -435,7 +435,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "T",
@@ -447,7 +447,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "PFE",
@@ -459,7 +459,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "MRVL",
@@ -471,7 +471,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "NET",
@@ -483,7 +483,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "STX",
@@ -495,7 +495,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "WDC",
@@ -507,7 +507,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "UBER",
@@ -519,7 +519,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "SCCO",
@@ -531,7 +531,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "BMY",
@@ -543,7 +543,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "NEM",
@@ -555,7 +555,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "MFG",
@@ -567,7 +567,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "BP",
@@ -579,7 +579,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "PBR",
@@ -591,7 +591,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "COF",
@@ -603,7 +603,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "CVS",
@@ -615,7 +615,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "VLO",
@@ -627,7 +627,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "PBR-A",
@@ -639,7 +639,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "MPC",
@@ -651,7 +651,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "SNDK",
@@ -663,7 +663,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "PSX",
@@ -675,7 +675,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "CMCSA",
@@ -687,7 +687,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "CNQ",
@@ -699,7 +699,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "AEM",
@@ -711,7 +711,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "NOW",
@@ -723,7 +723,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "RCL",
@@ -735,7 +735,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "MDLZ",
@@ -747,7 +747,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "TRV",
@@ -759,7 +759,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "ITUB",
@@ -771,7 +771,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "E",
@@ -783,7 +783,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "DDOG",
@@ -795,7 +795,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "HOOD",
@@ -807,7 +807,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "ASX",
@@ -819,7 +819,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "LYG",
@@ -831,7 +831,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "HPE",
@@ -843,7 +843,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "ALL",
@@ -855,7 +855,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "NU",
@@ -867,7 +867,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "NUE",
@@ -879,7 +879,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "DB",
@@ -891,7 +891,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "MET",
@@ -903,7 +903,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "OXY",
@@ -915,7 +915,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "KEYS",
@@ -927,7 +927,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "UI",
@@ -939,7 +939,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "F",
@@ -951,7 +951,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "COHR",
@@ -963,7 +963,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "DVN",
@@ -975,7 +975,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "NKE",
@@ -987,7 +987,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "BKR",
@@ -999,7 +999,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "CVE",
@@ -1011,7 +1011,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "P",
@@ -1023,7 +1023,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "NOK",
@@ -1035,7 +1035,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "RKT",
@@ -1047,7 +1047,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "SKYD",
@@ -1059,7 +1059,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "AMP",
@@ -1071,7 +1071,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "VALE",
@@ -1083,7 +1083,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "HLN",
@@ -1095,7 +1095,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "CCL",
@@ -1107,7 +1107,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "NTAP",
@@ -1119,7 +1119,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "AIG",
@@ -1131,7 +1131,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "AU",
@@ -1143,7 +1143,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "RKLB",
@@ -1155,7 +1155,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "CIEN",
@@ -1167,7 +1167,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "KB",
@@ -1179,7 +1179,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "ALAB",
@@ -1191,7 +1191,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "BSBR",
@@ -1203,7 +1203,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "AXON",
@@ -1215,7 +1215,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "IX",
@@ -1227,7 +1227,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "UAL",
@@ -1239,7 +1239,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "HSY",
@@ -1251,7 +1251,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "HIG",
@@ -1263,7 +1263,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "TER",
@@ -1275,7 +1275,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "ACGL",
@@ -1287,7 +1287,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "PCG",
@@ -1299,7 +1299,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "CHTR",
@@ -1311,7 +1311,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "CRWV",
@@ -1323,7 +1323,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "NTR",
@@ -1335,7 +1335,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "STLD",
@@ -1347,7 +1347,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "TS",
@@ -1359,7 +1359,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "UMC",
@@ -1371,7 +1371,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "JBL",
@@ -1383,7 +1383,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "DG",
@@ -1395,7 +1395,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "CQP",
@@ -1407,7 +1407,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "ECHO",
@@ -1419,7 +1419,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "CPRT",
@@ -1431,7 +1431,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "SHG",
@@ -1443,7 +1443,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "ADM",
@@ -1455,7 +1455,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "HPQ",
@@ -1467,7 +1467,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "VG",
@@ -1479,7 +1479,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "KHC",
@@ -1491,7 +1491,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "CLS",
@@ -1503,7 +1503,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "MSTR",
@@ -1515,7 +1515,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "BBD",
@@ -1527,7 +1527,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "EXPE",
@@ -1539,7 +1539,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "FOX",
@@ -1551,7 +1551,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "NBIS",
@@ -1563,7 +1563,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "HBAN",
@@ -1575,7 +1575,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "COIN",
@@ -1587,7 +1587,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "LSCC",
@@ -1599,7 +1599,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "NMR",
@@ -1611,7 +1611,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "TPR",
@@ -1623,7 +1623,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "EC",
@@ -1635,7 +1635,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "THC",
@@ -1647,7 +1647,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "FTI",
@@ -1659,7 +1659,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "TECK",
@@ -1671,7 +1671,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "U",
@@ -1683,7 +1683,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "BEP",
@@ -1695,7 +1695,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "AFRM",
@@ -1707,7 +1707,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "MKL",
@@ -1719,7 +1719,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "ALNY",
@@ -1731,7 +1731,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "KGC",
@@ -1743,7 +1743,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "FCNCA",
@@ -1755,7 +1755,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "LVS",
@@ -1767,7 +1767,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "L",
@@ -1779,7 +1779,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "SYF",
@@ -1791,7 +1791,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "BCE",
@@ -1803,7 +1803,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "RIVN",
@@ -1815,7 +1815,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "BBY",
@@ -1827,7 +1827,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "SNX",
@@ -1839,7 +1839,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "KEY",
@@ -1851,7 +1851,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "TSCO",
@@ -1863,7 +1863,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "BCH",
@@ -1875,7 +1875,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "SMCI",
@@ -1887,7 +1887,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "SNA",
@@ -1899,7 +1899,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "CRDO",
@@ -1911,7 +1911,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "WES",
@@ -1923,7 +1923,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "ASND",
@@ -1935,7 +1935,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "PR",
@@ -1947,7 +1947,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "SOFI",
@@ -1959,7 +1959,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "KSPI",
@@ -1971,7 +1971,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "BG",
@@ -1983,7 +1983,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "NTSK",
@@ -1995,7 +1995,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "HST",
@@ -2007,7 +2007,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "WF",
@@ -2019,7 +2019,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "CF",
@@ -2031,7 +2031,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "FSLR",
@@ -2043,7 +2043,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "PKX",
@@ -2055,7 +2055,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "OVV",
@@ -2067,7 +2067,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "OWL",
@@ -2079,7 +2079,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "TSEM",
@@ -2091,7 +2091,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "HAS",
@@ -2103,7 +2103,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "CNH",
@@ -2115,7 +2115,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "DINO",
@@ -2127,7 +2127,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "EG",
@@ -2139,7 +2139,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "YPF",
@@ -2151,7 +2151,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "LTM",
@@ -2163,7 +2163,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "CRBG",
@@ -2175,7 +2175,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "IONQ",
@@ -2187,7 +2187,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "NLY",
@@ -2199,7 +2199,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "GNRC",
@@ -2211,7 +2211,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "APA",
@@ -2223,7 +2223,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "NTNX",
@@ -2235,7 +2235,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "EQH",
@@ -2247,7 +2247,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "FICO",
@@ -2259,7 +2259,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "BURL",
@@ -2271,7 +2271,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "TRMB",
@@ -2283,7 +2283,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "ARCC",
@@ -2295,7 +2295,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "CX",
@@ -2307,7 +2307,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "PNFP",
@@ -2319,7 +2319,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "KEP",
@@ -2331,7 +2331,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "FIS",
@@ -2343,7 +2343,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "MKSI",
@@ -2355,7 +2355,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "BF-B",
@@ -2367,7 +2367,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "CDE",
@@ -2379,7 +2379,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "AEG",
@@ -2391,7 +2391,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "FN",
@@ -2403,7 +2403,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "CRCL",
@@ -2415,7 +2415,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "GDDY",
@@ -2427,7 +2427,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "FNF",
@@ -2439,7 +2439,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "AGI",
@@ -2451,7 +2451,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "BXP",
@@ -2463,7 +2463,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "ALLY",
@@ -2475,7 +2475,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "NXT",
@@ -2487,7 +2487,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "FRO",
@@ -2499,7 +2499,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "TLK",
@@ -2511,7 +2511,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "UHS",
@@ -2523,7 +2523,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "VIRT",
@@ -2535,7 +2535,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "QXO",
@@ -2547,7 +2547,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "GME",
@@ -2559,7 +2559,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "ASTS",
@@ -2571,7 +2571,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "GRAB",
@@ -2583,7 +2583,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "GL",
@@ -2595,7 +2595,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "MAAS",
@@ -2607,7 +2607,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "EVR",
@@ -2619,7 +2619,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "SMTC",
@@ -2631,7 +2631,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "AR",
@@ -2643,7 +2643,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "AGNC",
@@ -2655,7 +2655,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "RIG",
@@ -2667,7 +2667,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "DVA",
@@ -2679,7 +2679,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "CPT",
@@ -2691,7 +2691,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.303Z"
+      "asOf": "2026-12-28T10:41:58.153Z"
     },
     {
       "ticker": "RMBS",
@@ -2703,7 +2703,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "SNAP",
@@ -2715,7 +2715,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "MTCH",
@@ -2727,7 +2727,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "IAG",
@@ -2739,7 +2739,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "ONON",
@@ -2751,7 +2751,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "AMG",
@@ -2763,7 +2763,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "AA",
@@ -2775,7 +2775,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "STLA",
@@ -2787,7 +2787,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "SANM",
@@ -2799,7 +2799,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "HMY",
@@ -2811,7 +2811,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "FIVE",
@@ -2823,7 +2823,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "ARW",
@@ -2835,7 +2835,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "DKNG",
@@ -2847,7 +2847,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "UMBF",
@@ -2859,7 +2859,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "BMNR",
@@ -2871,7 +2871,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "VSAT",
@@ -2883,7 +2883,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "NCLH",
@@ -2895,7 +2895,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "MGM",
@@ -2907,7 +2907,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "HBM",
@@ -2919,7 +2919,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "YOU",
@@ -2931,7 +2931,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "VIAV",
@@ -2943,7 +2943,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "ZION",
@@ -2955,7 +2955,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "AAL",
@@ -2967,7 +2967,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "HL",
@@ -2979,7 +2979,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "CLF",
@@ -2991,7 +2991,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "ANF",
@@ -3003,7 +3003,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "BB",
@@ -3015,7 +3015,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "APTV",
@@ -3027,7 +3027,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "AMKR",
@@ -3039,7 +3039,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "LNC",
@@ -3051,7 +3051,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "EGO",
@@ -3063,7 +3063,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "JXN",
@@ -3075,7 +3075,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "MP",
@@ -3087,7 +3087,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "TTD",
@@ -3099,7 +3099,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "TTMI",
@@ -3111,7 +3111,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "SSL",
@@ -3123,7 +3123,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "AUR",
@@ -3135,7 +3135,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "ABVX",
@@ -3147,7 +3147,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "VCTR",
@@ -3159,7 +3159,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "GAP",
@@ -3171,7 +3171,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "CHRD",
@@ -3183,7 +3183,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "NIO",
@@ -3195,7 +3195,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "RIOT",
@@ -3207,7 +3207,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "CHDN",
@@ -3219,7 +3219,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "CMC",
@@ -3231,7 +3231,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "CAG",
@@ -3243,7 +3243,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "BTG",
@@ -3255,7 +3255,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "CAVA",
@@ -3267,7 +3267,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "TFPM",
@@ -3279,7 +3279,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "AVT",
@@ -3291,7 +3291,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "LYFT",
@@ -3303,7 +3303,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "FAF",
@@ -3315,7 +3315,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "VICR",
@@ -3327,7 +3327,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "RNG",
@@ -3339,7 +3339,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "CMBT",
@@ -3351,7 +3351,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "SGHC",
@@ -3363,7 +3363,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "RELY",
@@ -3375,7 +3375,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "MATX",
@@ -3387,7 +3387,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "VSNT",
@@ -3399,7 +3399,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "IREN",
@@ -3411,7 +3411,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "ENIC",
@@ -3423,7 +3423,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "URBN",
@@ -3435,7 +3435,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "FORM",
@@ -3447,7 +3447,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "VRNS",
@@ -3459,7 +3459,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "AG",
@@ -3471,7 +3471,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "INSW",
@@ -3483,7 +3483,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "TAL",
@@ -3495,7 +3495,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "CIG",
@@ -3507,7 +3507,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "KVYO",
@@ -3519,7 +3519,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "LUMN",
@@ -3531,7 +3531,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "BVN",
@@ -3543,7 +3543,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "WULF",
@@ -3555,7 +3555,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "SIMO",
@@ -3567,7 +3567,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "CTVA",
@@ -3579,7 +3579,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "SPHR",
@@ -3591,7 +3591,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "AROC",
@@ -3603,7 +3603,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "LEA",
@@ -3615,7 +3615,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "PATH",
@@ -3627,7 +3627,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "MGNI",
@@ -3639,7 +3639,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "MEOH",
@@ -3651,7 +3651,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "GLNG",
@@ -3663,7 +3663,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "M",
@@ -3675,7 +3675,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "LAUR",
@@ -3687,7 +3687,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "SNEX",
@@ -3699,7 +3699,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "MRX",
@@ -3711,7 +3711,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "XE",
@@ -3723,7 +3723,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "GEO",
@@ -3735,7 +3735,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "AGLT",
@@ -3747,7 +3747,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "GRAL",
@@ -3759,7 +3759,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "MXL",
@@ -3771,7 +3771,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "GFF",
@@ -3783,7 +3783,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "ENVA",
@@ -3795,19 +3795,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "MUR",
       "name": "Murphy Oil Corporation",
       "exchange": "NYQ",
-      "marketCap": 4213043712,
+      "marketCap": 4213970944,
       "currentPrice": 29.39,
       "dayPct": 1.27498,
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "EBC",
@@ -3819,7 +3819,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "GLXY",
@@ -3831,7 +3831,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
+    },
+    {
+      "ticker": "MCY",
+      "name": "Mercury General Corporation",
+      "exchange": "NYQ",
+      "marketCap": 4056663040,
+      "currentPrice": 73.24,
+      "dayPct": 0.37001,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "CWEN",
@@ -3843,7 +3855,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "MAT",
@@ -3855,19 +3867,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.969Z"
-    },
-    {
-      "ticker": "CAAP",
-      "name": "Corporación América Airports S.A.",
-      "exchange": "NYQ",
-      "marketCap": 3977907968,
-      "currentPrice": 24.35,
-      "dayPct": -0.286649,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "TRMD",
@@ -3879,7 +3879,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "SFBS",
@@ -3891,7 +3891,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "BOOT",
@@ -3903,7 +3903,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "NVST",
@@ -3915,7 +3915,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "BMA",
@@ -3927,7 +3927,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "NATL",
@@ -3939,7 +3939,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "CGAU",
@@ -3951,7 +3951,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "DLO",
@@ -3963,7 +3963,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "RGTI",
@@ -3975,7 +3975,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "DIOD",
@@ -3987,7 +3987,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "JOBY",
@@ -3999,7 +3999,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "APLD",
@@ -4011,7 +4011,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.610Z"
     },
     {
       "ticker": "AMC",
@@ -4023,7 +4023,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "QBTS",
@@ -4035,7 +4035,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "VTMX",
@@ -4047,7 +4047,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "LIF",
@@ -4059,7 +4059,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "SBLK",
@@ -4071,7 +4071,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "OII",
@@ -4083,7 +4083,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "BFH",
@@ -4095,7 +4095,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "WOR",
@@ -4107,7 +4107,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "TNK",
@@ -4119,7 +4119,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "HIW",
@@ -4131,7 +4131,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "ACAD",
@@ -4143,7 +4143,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "PARR",
@@ -4155,7 +4155,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "AEO",
@@ -4167,7 +4167,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "GPK",
@@ -4179,7 +4179,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "CRK",
@@ -4191,7 +4191,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "CIFR",
@@ -4203,7 +4203,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.518Z"
+      "asOf": "2026-12-28T10:41:56.922Z"
     },
     {
       "ticker": "ABM",
@@ -4215,7 +4215,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "HIMS",
@@ -4227,7 +4227,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "ZLAB",
@@ -4239,7 +4239,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "ONDS",
@@ -4251,7 +4251,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "SPNT",
@@ -4263,7 +4263,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "ADX",
@@ -4275,7 +4275,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "KLIC",
@@ -4287,7 +4287,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "ACLS",
@@ -4299,7 +4299,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "UEC",
@@ -4311,7 +4311,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "ARLP",
@@ -4323,7 +4323,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "HGV",
@@ -4335,7 +4335,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "DRH",
@@ -4347,7 +4347,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "TOWN",
@@ -4359,7 +4359,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "ACHR",
@@ -4371,7 +4371,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "LOPE",
@@ -4383,7 +4383,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "AVAH",
@@ -4395,7 +4395,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "SKWD",
@@ -4407,7 +4407,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "CSTM",
@@ -4419,7 +4419,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "ARIS",
@@ -4431,7 +4431,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "HSAI",
@@ -4443,7 +4443,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "ATHM",
@@ -4455,7 +4455,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
+    },
+    {
+      "ticker": "DAC",
+      "name": "Danaos Corporation",
+      "exchange": "NYQ",
+      "marketCap": 2743283456,
+      "currentPrice": 150.7,
+      "dayPct": 0.319529,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "CXW",
@@ -4467,7 +4479,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "CENX",
@@ -4479,7 +4491,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "LYCA",
@@ -4491,7 +4503,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "NMM",
@@ -4503,7 +4515,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "GDS",
@@ -4515,7 +4527,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "CHA",
@@ -4527,7 +4539,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "ALM",
@@ -4539,7 +4551,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "BTE",
@@ -4551,7 +4563,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "IOND",
@@ -4563,7 +4575,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "NMRK",
@@ -4575,7 +4587,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "SA",
@@ -4587,7 +4599,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "PHIN",
@@ -4599,7 +4611,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "FG",
@@ -4611,7 +4623,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "WIX",
@@ -4623,7 +4635,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "RNW",
@@ -4635,7 +4647,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "LTC",
@@ -4647,7 +4659,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "POWI",
@@ -4659,7 +4671,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "FSM",
@@ -4671,7 +4683,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "KSS",
@@ -4683,7 +4695,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "EROC",
@@ -4695,7 +4707,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "PENG",
@@ -4707,7 +4719,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "KYN",
@@ -4719,7 +4731,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "CUBI",
@@ -4731,7 +4743,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "MFP",
@@ -4743,7 +4755,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "PURR",
@@ -4755,7 +4767,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "WLY",
@@ -4767,7 +4779,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "AXTI",
@@ -4779,7 +4791,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "USAR",
@@ -4791,7 +4803,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "DGII",
@@ -4803,7 +4815,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "HCI",
@@ -4815,7 +4827,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "FBK",
@@ -4827,7 +4839,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "NVG",
@@ -4839,7 +4851,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.916Z"
     },
     {
       "ticker": "NESR",
@@ -4851,7 +4863,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.818Z"
+      "asOf": "2026-12-28T10:41:57.139Z"
     },
     {
       "ticker": "BULL",
@@ -4863,7 +4875,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:24.519Z"
+      "asOf": "2026-12-28T10:41:56.923Z"
     },
     {
       "ticker": "LPG",
@@ -4875,7 +4887,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "VERA",
@@ -4887,7 +4899,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "CSR",
@@ -4899,7 +4911,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
+    },
+    {
+      "ticker": "ETY",
+      "name": "Eaton Vance Tax-Managed Diversified Equity Income Fund",
+      "exchange": "NYQ",
+      "marketCap": 2091354368,
+      "currentPrice": 13.13,
+      "dayPct": 0.767463,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "ATEX",
@@ -4911,7 +4935,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.108Z"
+      "asOf": "2026-12-28T10:41:57.363Z"
     },
     {
       "ticker": "BUSE",
@@ -4923,7 +4947,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "IEP",
@@ -4935,7 +4959,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "ADEA",
@@ -4947,7 +4971,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "KMT",
@@ -4959,7 +4983,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "NGL",
+      "name": "NGL Energy Partners LP",
+      "exchange": "NYQ",
+      "marketCap": 1947598720,
+      "currentPrice": 15.73,
+      "dayPct": 1.54939,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "RVT",
@@ -4971,7 +5007,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "WWW",
@@ -4983,7 +5019,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ULCC",
@@ -4995,7 +5031,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "GTY",
@@ -5007,7 +5043,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "NWBI",
@@ -5019,7 +5055,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CEPU",
@@ -5031,7 +5067,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "PRLB",
@@ -5043,7 +5079,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "SAH",
@@ -5055,7 +5091,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "UAA",
@@ -5067,7 +5103,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "BCRX",
@@ -5079,7 +5115,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "UPST",
@@ -5091,7 +5127,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "GENI",
@@ -5103,7 +5139,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "GAB",
@@ -5115,7 +5151,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "UPBD",
@@ -5127,7 +5163,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "INTR",
@@ -5139,7 +5175,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "UA",
@@ -5151,7 +5187,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "TYRA",
@@ -5163,7 +5199,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "HCSG",
@@ -5175,7 +5211,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "HAPN",
@@ -5187,7 +5223,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "DBD",
+      "name": "Diebold Nixdorf, Incorporated",
+      "exchange": "NYQ",
+      "marketCap": 1731372544,
+      "currentPrice": 51.55,
+      "dayPct": -0.135606,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "KALU",
@@ -5199,7 +5247,31 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
+    },
+    {
+      "ticker": "CTS",
+      "name": "CTS Corporation",
+      "exchange": "NYQ",
+      "marketCap": 1716126208,
+      "currentPrice": 60.22,
+      "dayPct": -0.790774,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "MTX",
+      "name": "Minerals Technologies Inc.",
+      "exchange": "NYQ",
+      "marketCap": 1712481792,
+      "currentPrice": 55.12,
+      "dayPct": 0.181749,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ETG",
@@ -5211,7 +5283,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "ZBIO",
@@ -5223,7 +5295,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ETV",
@@ -5235,7 +5307,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ZD",
@@ -5247,7 +5319,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "NAT",
@@ -5259,7 +5331,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ITG",
@@ -5271,7 +5343,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "GABC",
@@ -5283,7 +5355,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "EFC",
@@ -5295,7 +5367,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "INSP",
@@ -5307,7 +5379,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ARLO",
@@ -5319,7 +5391,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "VET",
@@ -5331,7 +5403,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "HLIO",
@@ -5343,19 +5415,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "GLP",
-      "name": "Global Partners LP",
-      "exchange": "NYQ",
-      "marketCap": 1504152448,
-      "currentPrice": 44.47,
-      "dayPct": 2.46544,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "DCOM",
@@ -5367,7 +5427,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "OMCL",
@@ -5379,7 +5439,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "BJRI",
@@ -5391,7 +5451,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "BDJ",
@@ -5403,7 +5463,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "TEN",
@@ -5415,7 +5475,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "CBRL",
@@ -5427,19 +5487,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "ANDE",
-      "name": "The Andersons, Inc.",
-      "exchange": "NMS",
-      "marketCap": 1409450368,
-      "currentPrice": 41.87,
-      "dayPct": -0.7819949,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "EZPW",
@@ -5451,7 +5499,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "AGBK",
@@ -5463,7 +5511,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "TRLV",
@@ -5475,7 +5523,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "HOPE",
@@ -5487,7 +5535,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CXM",
@@ -5499,7 +5547,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "TRS",
@@ -5511,7 +5559,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "HE",
@@ -5523,7 +5571,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "MLCO",
@@ -5535,19 +5583,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "CNOB",
-      "name": "ConnectOne Bancorp, Inc.",
-      "exchange": "NMS",
-      "marketCap": 1334638720,
-      "currentPrice": 26.55,
-      "dayPct": 0.98896277,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "INVA",
@@ -5559,7 +5595,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "JBLU",
@@ -5571,19 +5607,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "GAM",
-      "name": "General American Investors Company, Inc.",
-      "exchange": "NYQ",
-      "marketCap": 1315770880,
-      "currentPrice": 55.21,
-      "dayPct": 0.272426,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "DOLE",
@@ -5595,7 +5619,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "LOB",
@@ -5607,7 +5631,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "DMLP",
@@ -5619,7 +5643,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CRI",
@@ -5631,7 +5655,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "IMOS",
@@ -5643,7 +5667,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
+    },
+    {
+      "ticker": "ALX",
+      "name": "Alexander's, Inc.",
+      "exchange": "NYQ",
+      "marketCap": 1266454656,
+      "currentPrice": 247.97,
+      "dayPct": 0.850007,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "OPRA",
@@ -5655,7 +5691,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "FLNC",
@@ -5667,7 +5703,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CMPR",
@@ -5679,7 +5715,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "AGRO",
@@ -5691,7 +5727,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "SMR",
@@ -5703,7 +5739,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.283Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "UVE",
@@ -5715,7 +5751,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
+    },
+    {
+      "ticker": "HQH",
+      "name": "Abrdn Healthcare Investors",
+      "exchange": "NYQ",
+      "marketCap": 1236895488,
+      "currentPrice": 21.04,
+      "dayPct": -0.567103,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "PRGS",
@@ -5727,19 +5775,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "WBTN",
-      "name": "WEBTOON Entertainment Inc.",
-      "exchange": "NMS",
-      "marketCap": 1234329088,
-      "currentPrice": 9.09,
-      "dayPct": 1.3377913,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "AMSC",
@@ -5751,7 +5787,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "TK",
@@ -5763,7 +5799,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "SENEA",
@@ -5775,7 +5811,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CBLL",
@@ -5787,7 +5823,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "QNST",
@@ -5799,7 +5835,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "NVGS",
@@ -5811,7 +5847,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "LADR",
@@ -5823,7 +5859,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "BKV",
@@ -5835,7 +5871,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "MLYS",
@@ -5847,7 +5883,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "FLNG",
@@ -5859,7 +5895,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "RPC",
@@ -5871,7 +5907,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ATLC",
@@ -5883,7 +5919,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "NPK",
@@ -5895,7 +5931,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
+    },
+    {
+      "ticker": "REX",
+      "name": "REX American Resources Corporation",
+      "exchange": "NYQ",
+      "marketCap": 1123327232,
+      "currentPrice": 33.86,
+      "dayPct": 0.444976,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "GOLD",
@@ -5907,7 +5955,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "OPEN",
@@ -5919,7 +5967,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "GO",
@@ -5931,7 +5979,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "KODK",
@@ -5943,7 +5991,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ACEL",
@@ -5955,7 +6003,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "OSBC",
@@ -5967,7 +6015,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "AORT",
@@ -5979,7 +6027,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.646Z"
     },
     {
       "ticker": "IRWD",
@@ -5991,7 +6039,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "COUR",
@@ -6003,7 +6051,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "XIFR",
@@ -6015,7 +6063,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.283Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "AOD",
@@ -6027,7 +6075,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "MCB",
@@ -6039,7 +6087,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "ETW",
@@ -6051,7 +6099,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.646Z"
     },
     {
       "ticker": "FUN",
@@ -6063,7 +6111,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "SECZ",
@@ -6075,7 +6123,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "SB",
@@ -6087,7 +6135,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "VLRS",
@@ -6099,7 +6147,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "JBGS",
@@ -6111,7 +6159,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "TYG",
@@ -6123,7 +6171,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "NFJ",
@@ -6135,7 +6183,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "VISN",
@@ -6147,7 +6195,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "BMBL",
@@ -6159,7 +6207,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "FSBC",
@@ -6171,7 +6219,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:58.646Z"
+    },
+    {
+      "ticker": "SMP",
+      "name": "Standard Motor Products, Inc.",
+      "exchange": "NYQ",
+      "marketCap": 916014272,
+      "currentPrice": 41,
+      "dayPct": 1.13468,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "HRTG",
@@ -6183,7 +6243,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "TUYA",
@@ -6195,7 +6255,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CAC",
@@ -6207,7 +6267,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
+    },
+    {
+      "ticker": "APOG",
+      "name": "Apogee Enterprises, Inc.",
+      "exchange": "NMS",
+      "marketCap": 902898880,
+      "currentPrice": 43.21,
+      "dayPct": 0.44165185,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "SWBI",
@@ -6219,7 +6291,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "GT",
@@ -6231,7 +6303,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.283Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "CNL",
@@ -6243,7 +6315,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CARS",
@@ -6255,7 +6327,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "CII",
+      "name": "BlackRock Enhanced Large Cap Core Fund, Inc.",
+      "exchange": "NYQ",
+      "marketCap": 885008192,
+      "currentPrice": 20.25,
+      "dayPct": 0.846614,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CTKB",
@@ -6267,7 +6351,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "APEI",
@@ -6279,7 +6363,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "FWRG",
@@ -6291,7 +6375,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "GMRS",
@@ -6303,7 +6387,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
+    },
+    {
+      "ticker": "SBSI",
+      "name": "Southside Bancshares, Inc.",
+      "exchange": "NYQ",
+      "marketCap": 854724288,
+      "currentPrice": 28.7,
+      "dayPct": 1.02077,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.646Z"
     },
     {
       "ticker": "CFFN",
@@ -6315,7 +6411,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CCNE",
@@ -6327,7 +6423,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "RGR",
@@ -6339,7 +6435,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.646Z"
     },
     {
       "ticker": "CPF",
@@ -6351,7 +6447,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "RERE",
@@ -6363,7 +6459,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "GPRK",
@@ -6375,19 +6471,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "LINC",
-      "name": "Lincoln Educational Services Corporation",
-      "exchange": "NMS",
-      "marketCap": 825868800,
-      "currentPrice": 26.83,
-      "dayPct": -1.793557,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "NXP",
@@ -6399,19 +6483,31 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "HAFC",
+      "name": "Hanmi Financial Corporation",
+      "exchange": "NMS",
+      "marketCap": 822079040,
+      "currentPrice": 27.88,
+      "dayPct": 0.9048136,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.646Z"
     },
     {
       "ticker": "ASC",
       "name": "Ardmore Shipping Corporation",
       "exchange": "NYQ",
-      "marketCap": 816628928,
+      "marketCap": 815644288,
       "currentPrice": 19.99,
       "dayPct": 0.301051,
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "LTGO",
@@ -6423,7 +6519,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "HSHP",
@@ -6435,11 +6531,11 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ADIG",
-      "name": "ADI Global Distribution Inc",
+      "name": "ADI Global Distribution Inc.",
       "exchange": "NYQ",
       "marketCap": 797262528,
       "currentPrice": 10.49,
@@ -6447,7 +6543,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "OPFI",
@@ -6459,19 +6555,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "MCS",
-      "name": "The Marcus Corporation",
-      "exchange": "NYQ",
-      "marketCap": 777600832,
-      "currentPrice": 25.01,
-      "dayPct": 1.50163,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "AESI",
@@ -6483,7 +6567,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "XTND",
@@ -6495,7 +6579,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "BVS",
@@ -6507,7 +6591,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "FWRD",
@@ -6519,7 +6603,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "SID",
@@ -6531,7 +6615,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "NPKI",
@@ -6543,7 +6627,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "GDRX",
@@ -6555,7 +6639,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "AEBI",
@@ -6567,7 +6651,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "KRT",
@@ -6579,7 +6663,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "HEPS",
@@ -6591,7 +6675,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "OOMA",
@@ -6603,7 +6687,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "LU",
@@ -6615,7 +6699,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "YEXT",
@@ -6627,7 +6711,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "DAKT",
@@ -6639,7 +6723,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "FOXF",
@@ -6651,7 +6735,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "SMBK",
@@ -6663,7 +6747,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "OI",
@@ -6675,7 +6759,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "OLMA",
@@ -6687,7 +6771,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "KURA",
@@ -6699,7 +6783,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "GOOS",
@@ -6711,7 +6795,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "LEGH",
@@ -6723,7 +6807,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
+    },
+    {
+      "ticker": "KRNT",
+      "name": "Kornit Digital Ltd.",
+      "exchange": "NMS",
+      "marketCap": 640201856,
+      "currentPrice": 14.9,
+      "dayPct": -0.13405132,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "DSP",
@@ -6735,7 +6831,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CLDT",
@@ -6747,7 +6843,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "PKOH",
+      "name": "Park-Ohio Holdings Corp.",
+      "exchange": "NMS",
+      "marketCap": 630003264,
+      "currentPrice": 43.54,
+      "dayPct": -0.54819065,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "MOBI",
@@ -6759,7 +6867,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "SENS",
@@ -6771,7 +6879,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "AROW",
@@ -6783,7 +6891,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CAPL",
@@ -6795,19 +6903,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
-    },
-    {
-      "ticker": "CASS",
-      "name": "Cass Information Systems, Inc.",
-      "exchange": "NMS",
-      "marketCap": 607532224,
-      "currentPrice": 47.48,
-      "dayPct": 0.55061054,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "SAFE",
@@ -6819,7 +6915,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "ETRA",
@@ -6831,7 +6927,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "VNET",
@@ -6843,7 +6939,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "VINP",
@@ -6855,7 +6951,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "NTGR",
@@ -6867,7 +6963,31 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "BOE",
+      "name": "BlackRock Enhanced Global Dividend Trust",
+      "exchange": "NYQ",
+      "marketCap": 595477312,
+      "currentPrice": 10.71,
+      "dayPct": 0.187095,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "BHK",
+      "name": "BlackRock Core Bond Trust",
+      "exchange": "NYQ",
+      "marketCap": 594405312,
+      "currentPrice": 8.23,
+      "dayPct": 1.23001,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "RMT",
@@ -6879,7 +6999,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ABX",
@@ -6891,7 +7011,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ROOT",
@@ -6903,7 +7023,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "MOMO",
@@ -6915,7 +7035,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "BNED",
@@ -6927,19 +7047,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "MOV",
-      "name": "Movado Group, Inc.",
-      "exchange": "NYQ",
-      "marketCap": 579508416,
-      "currentPrice": 25.97,
-      "dayPct": -1.88893,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CIM",
@@ -6951,7 +7059,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CARE",
@@ -6963,7 +7071,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "YSS",
@@ -6975,7 +7083,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ZVRA",
@@ -6987,19 +7095,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "BWMX",
-      "name": "Betterware de México, S.A.P.I. de C.V.",
-      "exchange": "NYQ",
-      "marketCap": 546473152,
-      "currentPrice": 13.84,
-      "dayPct": 1.2436,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "FMC",
@@ -7011,7 +7107,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "TBLA",
@@ -7023,7 +7119,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "TREE",
@@ -7035,7 +7131,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ACP",
@@ -7047,7 +7143,31 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "BWMX",
+      "name": "Betterware de México, S.A.P.I. de C.V.",
+      "exchange": "NYQ",
+      "marketCap": 515455872,
+      "currentPrice": 13.84,
+      "dayPct": 1.2436,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:57.917Z"
+    },
+    {
+      "ticker": "HQL",
+      "name": "Abrdn Life Sciences Investors",
+      "exchange": "NYQ",
+      "marketCap": 514410368,
+      "currentPrice": 16.43,
+      "dayPct": 0.305257,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.646Z"
     },
     {
       "ticker": "HNST",
@@ -7059,7 +7179,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "VTEX",
@@ -7071,7 +7191,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "IGD",
@@ -7083,7 +7203,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "IFN",
@@ -7095,7 +7215,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "NMCO",
@@ -7107,7 +7227,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "LOCO",
@@ -7119,7 +7239,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ALLT",
@@ -7131,7 +7251,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CWH",
@@ -7143,7 +7263,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "WIW",
+      "name": "Western Asset Inflation-Linked Opportunities & Income Fund",
+      "exchange": "NYQ",
+      "marketCap": 472953376,
+      "currentPrice": 7.73,
+      "dayPct": 0.389613,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "EVEX",
@@ -7155,7 +7287,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "BGY",
@@ -7167,7 +7299,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "MAGN",
@@ -7179,7 +7311,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "PEPG",
@@ -7191,7 +7323,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "EVH",
@@ -7203,7 +7335,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "IQ",
@@ -7215,7 +7347,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ACCO",
@@ -7227,7 +7359,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "AVK",
+      "name": "Advent Convertible and Income Fund",
+      "exchange": "NYQ",
+      "marketCap": 441487424,
+      "currentPrice": 10,
+      "dayPct": 0.908175,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.646Z"
     },
     {
       "ticker": "METC",
@@ -7239,7 +7383,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "ETB",
+      "name": "Eaton Vance Tax-Managed Buy-Write Income Fund",
+      "exchange": "NYQ",
+      "marketCap": 426814624,
+      "currentPrice": 14.53,
+      "dayPct": 0.762827,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "DDL",
@@ -7251,7 +7407,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "EMBC",
@@ -7263,19 +7419,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
-      "ticker": "SD",
-      "name": "SandRidge Energy, Inc.",
+      "ticker": "SGU",
+      "name": "Star Group, L.P.",
       "exchange": "NYQ",
-      "marketCap": 416714304,
-      "currentPrice": 11.23,
-      "dayPct": 0.537148,
+      "marketCap": 419842752,
+      "currentPrice": 12.8,
+      "dayPct": 1.42631,
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "UAMY",
@@ -7287,19 +7443,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "SOHU",
-      "name": "Sohu.com Limited",
-      "exchange": "NMS",
-      "marketCap": 384837120,
-      "currentPrice": 12.8,
-      "dayPct": 3.1426296,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "SSP",
@@ -7311,7 +7455,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "HBB",
+      "name": "Hamilton Beach Brands Holding Company",
+      "exchange": "NYQ",
+      "marketCap": 373204640,
+      "currentPrice": 27.77,
+      "dayPct": -2.25273,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "RBB",
@@ -7323,7 +7479,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "TBI",
@@ -7335,7 +7491,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "PERI",
@@ -7347,7 +7503,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "DSX",
@@ -7359,7 +7515,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "JAKK",
@@ -7371,7 +7527,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "FIP",
@@ -7383,7 +7539,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "TCPC",
@@ -7395,7 +7551,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "LEO",
@@ -7407,7 +7563,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "QUAD",
@@ -7419,7 +7575,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CBNA",
@@ -7431,19 +7587,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
-      "ticker": "CHMG",
-      "name": "Chemung Financial Corporation",
+      "ticker": "TWIN",
+      "name": "Twin Disc, Incorporated",
       "exchange": "NMS",
-      "marketCap": 334703776,
-      "currentPrice": 69.4,
-      "dayPct": 1.4916705,
+      "marketCap": 330178784,
+      "currentPrice": 22.71,
+      "dayPct": -1.2608736,
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "PLAY",
@@ -7455,7 +7611,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "API",
@@ -7467,7 +7623,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CAL",
@@ -7479,7 +7635,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "FRD",
+      "name": "Friedman Industries, Incorporated",
+      "exchange": "NMS",
+      "marketCap": 312141440,
+      "currentPrice": 43.32,
+      "dayPct": -0.0461478,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "CSIQ",
@@ -7491,7 +7659,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "HCKT",
+      "name": "The Hackett Group, Inc.",
+      "exchange": "NMS",
+      "marketCap": 310303104,
+      "currentPrice": 12.51,
+      "dayPct": 0.8871017,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.646Z"
     },
     {
       "ticker": "SPXX",
@@ -7503,7 +7683,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.646Z"
     },
     {
       "ticker": "ASG",
@@ -7515,19 +7695,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "ADV",
-      "name": "Advantage Solutions Inc.",
-      "exchange": "NMS",
-      "marketCap": 298797056,
-      "currentPrice": 23.4,
-      "dayPct": 2.0942388,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "GCO",
@@ -7539,7 +7707,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "TWI",
@@ -7551,7 +7719,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "TROX",
@@ -7563,7 +7731,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "HIX",
@@ -7575,7 +7743,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ENVX",
@@ -7587,7 +7755,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "KREF",
@@ -7599,7 +7767,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "AFB",
+      "name": "AllianceBernstein National Municipal Income Fund, Inc.",
+      "exchange": "NYQ",
+      "marketCap": 277388608,
+      "currentPrice": 9.65,
+      "dayPct": 0.730686,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "TEI",
@@ -7611,7 +7791,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.646Z"
+    },
+    {
+      "ticker": "MMD",
+      "name": "NYLI MacKay DefinedTerm Muni Opportunities Fund",
+      "exchange": "NYQ",
+      "marketCap": 259532016,
+      "currentPrice": 13.82,
+      "dayPct": 1.24542,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "SND",
@@ -7623,7 +7815,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "RELL",
+      "name": "Richardson Electronics, Ltd.",
+      "exchange": "NMS",
+      "marketCap": 240556928,
+      "currentPrice": 16.17,
+      "dayPct": 0.62227994,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "BIOA",
@@ -7635,7 +7839,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "BAK",
@@ -7647,7 +7851,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "JRS",
+      "name": "Nuveen Real Estate Income Fund",
+      "exchange": "NYQ",
+      "marketCap": 219871712,
+      "currentPrice": 7.61,
+      "dayPct": 0.263504,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CCOI",
@@ -7659,7 +7875,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "HRZN",
@@ -7671,7 +7887,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ONIT",
@@ -7683,7 +7899,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "XNET",
@@ -7695,7 +7911,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "CMTG",
@@ -7707,7 +7923,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "OPTU",
@@ -7719,7 +7935,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "MFM",
@@ -7731,7 +7947,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "KLTR",
@@ -7743,7 +7959,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "NTH",
@@ -7755,7 +7971,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
+    },
+    {
+      "ticker": "MSB",
+      "name": "Mesabi Trust",
+      "exchange": "NYQ",
+      "marketCap": 191552144,
+      "currentPrice": 14.6,
+      "dayPct": 6.0276,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "GLOO",
@@ -7767,7 +7995,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "TTEC",
@@ -7779,7 +8007,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "XRX",
@@ -7791,7 +8019,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.283Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "GEMI",
@@ -7803,7 +8031,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
+    },
+    {
+      "ticker": "LMNR",
+      "name": "Limoneira Company",
+      "exchange": "NMS",
+      "marketCap": 173704640,
+      "currentPrice": 9.58,
+      "dayPct": -0.10427767,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "NCMI",
@@ -7815,7 +8055,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CURV",
@@ -7827,7 +8067,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "ABR",
@@ -7839,7 +8079,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.283Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "GPRO",
@@ -7851,7 +8091,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "BLND",
@@ -7863,19 +8103,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "EHI",
-      "name": "Western Asset Global High Income Fund Inc.",
-      "exchange": "NYQ",
-      "marketCap": 153619696,
-      "currentPrice": 5.07,
-      "dayPct": 0.795228,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "VLN",
@@ -7887,7 +8115,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "HUMA",
@@ -7899,7 +8127,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.283Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
+    },
+    {
+      "ticker": "AP",
+      "name": "Ampco-Pittsburgh Corporation",
+      "exchange": "NYQ",
+      "marketCap": 148329488,
+      "currentPrice": 7.18,
+      "dayPct": -5.15192,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.646Z"
     },
     {
       "ticker": "RNA",
@@ -7911,7 +8151,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "PSFE",
@@ -7923,7 +8163,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "MITT",
@@ -7935,7 +8175,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "KLC",
@@ -7947,7 +8187,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "BHR",
@@ -7959,7 +8199,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "FC",
@@ -7971,7 +8211,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "SES",
@@ -7983,7 +8223,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.283Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "MHF",
@@ -7995,7 +8235,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CNDT",
@@ -8007,7 +8247,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "GLAS",
@@ -8019,7 +8259,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "ACR",
@@ -8031,7 +8271,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "HGLB",
@@ -8043,7 +8283,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "AXR",
@@ -8055,7 +8295,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
+    },
+    {
+      "ticker": "NMI",
+      "name": "Nuveen Municipal High Income Fund, Inc.",
+      "exchange": "NYQ",
+      "marketCap": 104235384,
+      "currentPrice": 8.63,
+      "dayPct": 0.700122,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "RGP",
@@ -8067,7 +8319,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.283Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
+    },
+    {
+      "ticker": "SRI",
+      "name": "Stoneridge, Inc.",
+      "exchange": "NYQ",
+      "marketCap": 97936928,
+      "currentPrice": 3.43,
+      "dayPct": -1.15274,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "SBI",
@@ -8079,7 +8343,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:57.917Z"
     },
     {
       "ticker": "HCAT",
@@ -8091,7 +8355,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "CABA",
@@ -8103,7 +8367,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.283Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "PAL",
@@ -8115,7 +8379,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "LENZ",
@@ -8127,7 +8391,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "OGI",
@@ -8139,7 +8403,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "CAPR",
@@ -8151,7 +8415,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "SRFM",
@@ -8163,7 +8427,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "ZVIA",
@@ -8175,7 +8439,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "NFE",
@@ -8187,7 +8451,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "RC",
@@ -8199,7 +8463,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "OXSQ",
@@ -8211,7 +8475,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "SRG",
@@ -8223,7 +8487,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "VIOT",
@@ -8235,7 +8499,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "IH",
@@ -8247,7 +8511,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "PVL",
@@ -8259,7 +8523,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "UEIC",
@@ -8271,19 +8535,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
-    },
-    {
-      "ticker": "NRT",
-      "name": "North European Oil Royalty Trust",
-      "exchange": "NYQ",
-      "marketCap": 58268344,
-      "currentPrice": 6.34,
-      "dayPct": 0.794916,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "INSG",
@@ -8295,7 +8547,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "MCHX",
@@ -8307,7 +8559,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "CANG",
@@ -8319,7 +8571,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "EMPD",
@@ -8331,7 +8583,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "RFL",
@@ -8343,7 +8595,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "SKIL",
@@ -8355,7 +8607,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "PEW",
@@ -8367,7 +8619,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "NMRA",
@@ -8379,7 +8631,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "SQNS",
@@ -8391,7 +8643,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "STKE",
@@ -8403,7 +8655,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
+    },
+    {
+      "ticker": "YRD",
+      "name": "Yiren Digital Ltd.",
+      "exchange": "NYQ",
+      "marketCap": 26876458,
+      "currentPrice": 0.3072,
+      "dayPct": 5.20549,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "TXMD",
@@ -8415,7 +8679,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "AVD",
@@ -8427,7 +8691,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "VIP",
@@ -8439,7 +8703,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "TEAD",
@@ -8451,7 +8715,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.283Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "CABO",
@@ -8463,7 +8727,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "EQS",
@@ -8475,7 +8739,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "MTR",
@@ -8487,7 +8751,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "CSTE",
@@ -8499,7 +8763,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "BOLD",
@@ -8511,7 +8775,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "SMCIP",
@@ -8523,139 +8787,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.451Z"
-    },
-    {
-      "ticker": "ETY",
-      "name": "Eaton Vance Tax-Managed Diversified Equity Income Fund",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 13.13,
-      "dayPct": 0.767463,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "AFB",
-      "name": "AllianceBernstein National Municipal Income Fund, Inc.",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 9.65,
-      "dayPct": 0.730686,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "MCY",
-      "name": "Mercury General Corporation",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 73.24,
-      "dayPct": 0.37001,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
-    },
-    {
-      "ticker": "AVK",
-      "name": "Advent Convertible and Income Fund",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 10,
-      "dayPct": 0.908175,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "NMI",
-      "name": "Nuveen Municipal High Income Fund, Inc.",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 8.63,
-      "dayPct": 0.700122,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "BOE",
-      "name": "BlackRock Enhanced Global Dividend Trust",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 10.71,
-      "dayPct": 0.187095,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "IGA",
-      "name": "Voya Global Advantage and Premium Opportunity Fund",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 10.05,
-      "dayPct": 0.449776,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:25.970Z"
-    },
-    {
-      "ticker": "GOOGM",
-      "name": "Alphabet Inc.",
-      "exchange": "NMS",
-      "marketCap": null,
-      "currentPrice": 43.74,
-      "dayPct": 1.0395027,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "BHK",
-      "name": "BlackRock Core Bond Trust",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 8.23,
-      "dayPct": 1.23001,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "GOOGN",
-      "name": "Alphabet Inc.",
-      "exchange": "NMS",
-      "marketCap": null,
-      "currentPrice": 43.07,
-      "dayPct": 0.81928474,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "WIW",
-      "name": "Western Asset Inflation-Linked Opportunities & Income Fund",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 7.73,
-      "dayPct": 0.389613,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:57.611Z"
     },
     {
       "ticker": "COF-PI",
@@ -8667,19 +8799,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "PMO",
-      "name": "Franklin Municipal Opportunities Trust",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 9.61,
-      "dayPct": 1.58562,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "COF-PJ",
@@ -8691,151 +8811,19 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
-      "ticker": "JRS",
-      "name": "Nuveen Real Estate Income Fund",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 7.61,
-      "dayPct": 0.263504,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "NEE-PT",
-      "name": "NextEra Energy, Inc.",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 48.17,
-      "dayPct": 0.333264,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "C-PR",
-      "name": "Citigroup Inc.",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 21.62,
-      "dayPct": 0.371402,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "MS-PP",
-      "name": "Morgan Stanley",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 22.78,
-      "dayPct": 0.573956,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "MMD",
-      "name": "NYLI MacKay DefinedTerm Muni Opportunities Fund",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 13.82,
-      "dayPct": 1.24542,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "COF-PL",
-      "name": "Capital One Financial Corporation",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 13.91,
-      "dayPct": 0.578452,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "CFG-PE",
-      "name": "Citizens Financial Group, Inc.",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 16.67,
-      "dayPct": -0.239372,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "SJT",
-      "name": "San Juan Basin Royalty Trust",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 4.95,
-      "dayPct": 2.9106,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "MS-PQ",
-      "name": "Morgan Stanley",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 23.3408,
-      "dayPct": 0.390535,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "NTRSO",
-      "name": "Northern Trust Corporation",
+      "ticker": "GOOGM",
+      "name": "Alphabet Inc.",
       "exchange": "NMS",
       "marketCap": null,
-      "currentPrice": 16.7,
-      "dayPct": 1.2121258,
+      "currentPrice": 43.74,
+      "dayPct": 1.0395027,
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "MET-PF",
-      "name": "MetLife, Inc.",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 16.25,
-      "dayPct": 0,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
-    },
-    {
-      "ticker": "COF-PN",
-      "name": "Capital One Financial Corporation",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 13.54,
-      "dayPct": 0.222056,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
       "ticker": "MS-PO",
@@ -8847,19 +8835,103 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
     },
     {
-      "ticker": "TX",
-      "name": "Ternium S.A.",
+      "ticker": "C-PR",
+      "name": "Citigroup Inc.",
       "exchange": "NYQ",
       "marketCap": null,
-      "currentPrice": 53.35,
-      "dayPct": 0.168983,
+      "currentPrice": 21.62,
+      "dayPct": 0.371402,
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:26.976Z"
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "MET-PF",
+      "name": "MetLife, Inc.",
+      "exchange": "NYQ",
+      "marketCap": null,
+      "currentPrice": 16.25,
+      "dayPct": 0,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "GOOGN",
+      "name": "Alphabet Inc.",
+      "exchange": "NMS",
+      "marketCap": null,
+      "currentPrice": 43.07,
+      "dayPct": 0.81928474,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "MS-PQ",
+      "name": "Morgan Stanley",
+      "exchange": "NYQ",
+      "marketCap": null,
+      "currentPrice": 23.3408,
+      "dayPct": 0.390535,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "MS-PL",
+      "name": "Morgan Stanley",
+      "exchange": "NYQ",
+      "marketCap": null,
+      "currentPrice": 17.42,
+      "dayPct": -0.400227,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "NEE-PS",
+      "name": "NextEra Energy, Inc.",
+      "exchange": "NYQ",
+      "marketCap": null,
+      "currentPrice": 51.06,
+      "dayPct": 0.531602,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "SCHW-PJ",
+      "name": "The Charles Schwab Corporation",
+      "exchange": "NYQ",
+      "marketCap": null,
+      "currentPrice": 15.32,
+      "dayPct": -0.195444,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.645Z"
+    },
+    {
+      "ticker": "CFG-PE",
+      "name": "Citizens Financial Group, Inc.",
+      "exchange": "NYQ",
+      "marketCap": null,
+      "currentPrice": 16.67,
+      "dayPct": -0.239372,
+      "sector": "",
+      "currency": "USD",
+      "source": "Yahoo Finance discovery",
+      "asOf": "2026-12-28T10:41:58.646Z"
     },
     {
       "ticker": "ENVXW",
@@ -8871,31 +8943,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
-    },
-    {
-      "ticker": "MSB",
-      "name": "Mesabi Trust",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 14.6,
-      "dayPct": 6.0276,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
-    },
-    {
-      "ticker": "YRD",
-      "name": "Yiren Digital Ltd.",
-      "exchange": "NYQ",
-      "marketCap": null,
-      "currentPrice": 0.3072,
-      "dayPct": 5.20549,
-      "sector": "",
-      "currency": "USD",
-      "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "IMSRW",
@@ -8907,7 +8955,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     },
     {
       "ticker": "XRXDW",
@@ -8919,7 +8967,7 @@
       "sector": "",
       "currency": "USD",
       "source": "Yahoo Finance discovery",
-      "asOf": "2026-12-27T09:42:27.284Z"
+      "asOf": "2026-12-28T10:41:58.871Z"
     }
   ]
 }
