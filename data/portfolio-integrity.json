@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T17:33:53.208Z",
-  "localDate": "2026-12-29",
-  "localTime": "18:33",
-  "status": "WARN",
+  "checkedAt": "2027-01-01T16:54:54.080Z",
+  "localDate": "2027-01-01",
+  "localTime": "17:54",
+  "status": "FAIL",
   "errors": [],
   "warnings": [
-    "Market feed stale/invalid: 403 minutes"
+    "Market feed stale/invalid: 434 minutes"
   ],
   "reconciled": {
     "ledgerTransactions": 7,
@@ -29,13 +29,13 @@
     "recordedCash": 2.12,
     "expectedTotalFees": 80,
     "recordedTotalFees": 80,
-    "marketFetchedAt": "2026-12-29T10:50:28.575Z",
-    "marketAgeMinutes": 403
+    "marketFetchedAt": "2027-01-01T09:41:11.676Z",
+    "marketAgeMinutes": 434
   },
   "tradeWindow": {
-    "weekday": "Tue",
-    "localHour": 18,
-    "localMinute": 33,
-    "auditAdded": false
+    "weekday": "Fri",
+    "localHour": 17,
+    "localMinute": 54,
+    "auditAdded": true
   }
 }
